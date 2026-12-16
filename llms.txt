@@ -1,0 +1,33 @@
+# OpenChatCut
+
+> Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering
+
+## Documentation
+
+- [README](README.md): project overview and primary usage documentation.
+- [CHANGELOG.md](CHANGELOG.md): version history.
+- [LICENSE](LICENSE): license terms.
+- [README_ZH.md](README_ZH.md): Chinese project overview and usage.
+
+## Technology
+
+- JavaScript / Node.js (`package.json`).
+
+## Project structure
+
+- `assets/`: static assets.
+- `cli/`: command-line application.
+- `config/`: application configuration.
+- `desktop/`.
+- `public/`: public web root or static assets.
+- `remotion/`.
+- `scripts/`: developer and build scripts.
+- `server/`.
+- `shared/`.
+- `skills/`.
+- `src/`: primary source code.
+
+## Repository
+
+- [GitHub repository](https://github.com/empresanjanini/OpenChatCut)
+- Default branch: `main`.
